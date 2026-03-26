@@ -1,0 +1,5 @@
+gitpull
+npm install && npm run build
+npx cap add ios / npx capp add android
+npx cap sync
+npx cap open ios / npx cap open android
